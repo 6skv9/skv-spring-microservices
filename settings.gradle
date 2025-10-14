@@ -1,0 +1,9 @@
+rootProject.name = 'skv-spring-microservices'
+
+include 'user-service'
+include 'product-service'
+include 'order-service'
+include 'user-service'
+include 'eureka-server'
+include 'auth-lib'
+
